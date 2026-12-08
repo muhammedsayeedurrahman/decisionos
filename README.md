@@ -4,10 +4,8 @@
 
 **Voice-first task management** with real-time collaboration, powered by Next.js 16, Supabase, and OpenAI Whisper.
 
-[![CI](https://github.com/YOUR_USERNAME/decisionos/workflows/CI/badge.svg)](https://github.com/YOUR_USERNAME/decisionos/actions)
-[![codecov](https://codecov.io/gh/YOUR_USERNAME/decisionos/branch/main/graph/badge.svg)](https://codecov.io/gh/YOUR_USERNAME/decisionos)
-[![Tests](https://img.shields.io/badge/tests-63%20passing-success)](https://github.com/YOUR_USERNAME/decisionos)
-[![Coverage](https://img.shields.io/badge/coverage-91.5%25%20(core)-brightgreen)](https://github.com/YOUR_USERNAME/decisionos)
+[![CI](https://github.com/muhammedsayeedurrahman/decisionos/workflows/CI/badge.svg)](https://github.com/muhammedsayeedurrahman/decisionos/actions)
+[![codecov](https://codecov.io/gh/muhammedsayeedurrahman/decisionos/branch/main/graph/badge.svg)](https://codecov.io/gh/muhammedsayeedurrahman/decisionos)
 
 ---
 
